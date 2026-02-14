@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Mustard AI",
+  "version": "6.7.0",
+  "description": "best ai made by davon",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png"
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["http://127.0.0.1:1234/*", "https://fonts.googleapis.com/*", "https://fonts.gstatic.com/*"]
+}

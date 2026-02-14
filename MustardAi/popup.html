@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=520, height=520">
+  <title>LM Studio Chat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="katex/katex.min.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <button type="button" id="newChatBtn" class="new-chat-btn" title="New chat">
+      <span class="new-chat-icon">+</span>
+      <span>New chat</span>
+    </button>
+    <div id="chatList" class="chat-list"></div>
+  </aside>
+  <div class="content-area">
+    <header class="header">
+      <img src="logo.png" alt="Logo" class="logo" id="logo" onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex';">
+      <div class="logo-fallback" id="logoFallback">LM Studio</div>
+      <select id="modelSelect" class="model-select" title="Select model">
+        <option value="">Load models…</option>
+      </select>
+    </header>
+
+    <main class="main">
+      <div id="chatContainer" class="chat-container"></div>
+    <div class="input-wrap">
+      <div class="input-row">
+        <textarea id="userInput" class="input" rows="2" placeholder="Ask anything…" maxlength="4096"></textarea>
+        <button type="button" id="sendBtn" class="send-btn action-btn" title="Send">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+        </button>
+        <button type="button" id="stopBtn" class="stop-btn action-btn hidden" title="Stop generating">
+          <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="status" class="status"></div>
+    </main>
+  </div>
+
+  <script src="katex/katex.min.js"></script>
+  <script src="katex/auto-render.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
